@@ -6,7 +6,11 @@ using namespace std;
 
 int main() {
     vector<int> prices = {7, 1, 5, 3, 6, 4};
-
+    cout<< "Stock prices: ";
+    for (int price : prices) {
+        cout << price << " ";
+    }
+    cout << endl;   
     int i = 0;
     int j = 1;
     int profit = 0;

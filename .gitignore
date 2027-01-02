@@ -4,3 +4,8 @@
 # Ignore object files
 *.o
 *.obj
+
+# Ignore compiled Python files
+*.pyc
+
+.vscode/

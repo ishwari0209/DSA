@@ -5,18 +5,7 @@ class node{
     public:
     int data;
     node* next;
-    public:
-    node(int val, node* next)
-    {
-        data=val;
-        this->next=next;
-    }
-    public:
-    node(int val)
-    {
-        data=val;
-        next=nullptr;
-    }
+
    static node* convertarr2ll(const vector<int> &arr)
     {
         node* head=new node(arr[0]);
